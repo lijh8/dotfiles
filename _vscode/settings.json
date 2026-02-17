@@ -6,8 +6,8 @@
   "C_Cpp.default.compilerArgs": [ // if no compile_commands.json database found in workspace root directory
     // https://code.visualstudio.com/docs/cpp/customize-cpp-settings
     // compilerArgs: Compiler arguments to modify the includes paths or defines used
-    // "-DNDEBUG",
-    "-DNGLOG_USE_EXPORT", // CPPFLAGS += -DNGLOG_USE_EXPORT
+    // "-DNDEBUG", // CPPFLAGS += -DNGLOG_USE_EXPORT
+    "-DNGLOG_USE_EXPORT",
     "-std=c++17",
     "-Wall",
     "-Wextra",
@@ -34,8 +34,8 @@
     // "--header-insertion=never",
   ],
   "clangd.fallbackFlags": [ // if no compile_commands.json database found in workspace root directory
-    // "-DNDEBUG",
-    "-DNGLOG_USE_EXPORT", // CPPFLAGS += -DNGLOG_USE_EXPORT
+    // "-DNDEBUG", // CPPFLAGS += -DNGLOG_USE_EXPORT
+    "-DNGLOG_USE_EXPORT",
     "-std=c++17", // all with this: .clangd, compile_commands.json, compile_flags.txt
     "-Wall",
     "-Wextra",

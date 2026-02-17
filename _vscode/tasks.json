@@ -8,7 +8,10 @@
       "type": "cppbuild",
       "label": "make",
       "command": "make",
-      "args": [],
+      "args": [
+        "-j4",
+        "BUILD_TYPE=DEBUG"
+      ],
       "options": {
         "cwd": "${workspaceFolder}/src"
       },
